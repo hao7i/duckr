@@ -10,7 +10,7 @@ FacebookAuthButton.propTypes = {
 export default function FacebookAuthButton({ onAuth, isFetching }) {
   return (
     <button onClick={onAuth} className={button}>
-      {isFetching === true ? 'Loading' : 'Login with facebook'}
+      {isFetching === true ? 'Loading' : 'Login with Google'}
     </button>
   );
 }
